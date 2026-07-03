@@ -272,19 +272,24 @@ if uploaded_file is not None:
     st.subheader("🗄️ Load Data into MySQL")
 
     if st.button("Load to MySQL"):
+        try:
+            cleaned_df = st.session_state["cleaned_df"]
 
-        cleaned_df = st.session_state["cleaned_df"]
-        if cleaned_df is None:
-            st.error("Please clean data before loading to MySQL")
-            st.stop()
+            if cleaned_df is None:
+                st.error("Please clean data before loading to MySQL")
+                st.stop()
 
-        table_name = "cleaned_data"
+            table_name = "cleaned_data"
 
-        load_to_mysql(cleaned_df, table_name, engine)
+            load_to_mysql(cleaned_df, table_name, engine)
 
-        st.success(f"Data loaded successfully into MySQL table: {table_name}")
-        logging.info(f"Loaded {len(cleaned_df)} rows into MySQL table cleaned_data")
-        
+            st.success(f"Data loaded successfully into MySQL table: {table_name}")
+
+            logging.info(f"Loaded {len(cleaned_df)} rows into MySQL table cleaned_data")
+
+        except Exception as e:
+            st.warning("Database not available in cloud. Running in demo mode.")
+            st.write("Error:", e)
 
     st.subheader("🧠 SQL Query Engine")
 
