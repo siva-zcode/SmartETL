@@ -1,0 +1,21 @@
+2026-07-03 23:30:32,733 - INFO - Uploaded file: sample_sales.csv
+2026-07-03 23:30:38,191 - INFO - Uploaded file: sample_sales.csv
+2026-07-03 23:30:38,282 - INFO - Data cleaning completed
+2026-07-03 23:30:40,703 - INFO - Uploaded file: sample_sales.csv
+2026-07-03 23:30:41,450 - INFO - Loaded 20 rows into MySQL table cleaned_data
+2026-07-03 23:30:42,988 - INFO - Uploaded file: sample_sales.csv
+2026-07-03 23:30:43,153 - INFO - Executed SQL query: SELECT * FROM cleaned_data LIMIT 10
+2026-07-03 23:36:38,344 - INFO - Uploaded file: sample_sales.csv | Size: 1572 bytes
+2026-07-03 23:36:48,912 - INFO - Uploaded file: sample_sales.csv | Size: 1572 bytes
+2026-07-03 23:36:49,244 - INFO - Data cleaning completed
+2026-07-03 23:36:51,794 - INFO - Uploaded file: sample_sales.csv | Size: 1572 bytes
+2026-07-03 23:36:52,903 - INFO - Loaded 20 rows into MySQL table cleaned_data
+2026-07-03 23:36:55,439 - INFO - Uploaded file: sample_sales.csv | Size: 1572 bytes
+2026-07-03 23:36:55,870 - INFO - Executed SQL query: SELECT * FROM cleaned_data LIMIT 10
+2026-07-03 23:43:54,163 - INFO - Uploaded file: sample_sales.csv | Size: 1572 bytes
+2026-07-03 23:44:33,524 - INFO - Uploaded file: sample_sales.csv | Size: 1572 bytes
+2026-07-03 23:44:33,912 - INFO - Data cleaning completed
+2026-07-03 23:44:44,763 - INFO - Uploaded file: sample_sales.csv | Size: 1572 bytes
+2026-07-03 23:44:45,681 - INFO - Loaded 20 rows into MySQL table cleaned_data
+2026-07-03 23:44:47,764 - INFO - Uploaded file: sample_sales.csv | Size: 1572 bytes
+2026-07-03 23:44:48,222 - INFO - Executed SQL query: SELECT * FROM cleaned_data LIMIT 10

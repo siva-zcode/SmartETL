@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Streamlit cache
+.streamlit/
+
+# Runtime folders
+uploads/
+cleaned/
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
